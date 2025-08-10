@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruffy - Tic Tac Toe Game</title>
+
+    <!-- --------------------------------------------------- CSS File ------------------------------------------------ -->
+
+    <!-- Icons CSS -->
+    <script
+      src="https://kit.fontawesome.com/3bfd3ce9e5.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Css File - Desktop -->
+    <link rel="stylesheet" href="./css/style.css " />
+
+  
+
+    <!-- --------------------------------------------------- CSS File ------------------------------------------------ -->
+  </head>
+  <body>
+    <!-- --------------------------------------------------- Website content --------------------------------------------- -->
+
+    <!-- Main Wrapper.............. -->
+    <div class="main flex" id="main">
+      <div class="grid">
+        <div class="turn yellow" data-id="turn">
+          <i class="fa-solid fa-x"></i>
+          <p class="yellow">Player 1, you're up!</p>
+        </div>
+        <div class="menu" data-id="menu">
+          <button class="menu-btn" data-id="menu-btn">
+            Actions
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+
+          <div class="items border hidden" data-id="menu-items">
+            <h4 data-id="reset-btn">Reset</h4>
+            <h4 data-id="new-round-btn">New Round</h4>
+          </div>
+        </div>
+
+        <div class="square shadow" data-id="square" id="1"></div>
+        <div class="square shadow" data-id="square" id="2"></div>
+        <div class="square shadow" data-id="square" id="3"></div>
+        <div class="square shadow" data-id="square" id="4"></div>
+        <div class="square shadow" data-id="square" id="5"></div>
+        <div class="square shadow" data-id="square" id="6"></div>
+        <div class="square shadow" data-id="square" id="7"></div>
+        <div class="square shadow" data-id="square" id="8"></div>
+        <div class="square shadow" data-id="square" id="9"></div>
+
+        <div class="score shadow" style="background-color: var(--turquoise)">
+          <p>Player 1</p>
+          <span data-id="p1-wins">0 wins</span>
+        </div>
+        <div class="score shadow" style="background-color: var(--light-gray)">
+          <p>Ties</p>
+          <span data-id="ties">0</span>
+        </div>
+        <div class="score shadow" style="background-color: var(--yellow)">
+          <p>Player 2</p>
+          <span data-id="p2-wins">0 wins</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal that opens when game ends -->
+    <div class="modal hidden" data-id="modal">
+      <div class="modal-contents">
+        <p data-id="modal-text">Player 1 wins!</p>
+        <button data-id="modal-btn">Play again</button>
+      </div>
+    </div>
+
+    <!-- --------------------------------------------------- Website content ----------------------------------------------->
+
+    <!-- --------------------------------------------------- Script File ------------------------------------------------ -->
+
+    <!-- Javascript file... -->
+    <script src="./js/script.js"></script>
+
+    <!-- --------------------------------------------------- Script File ------------------------------------------------ -->
+  </body>
+</html>
